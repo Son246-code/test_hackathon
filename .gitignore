@@ -1,0 +1,7 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+outputs/
+benchmark_outputs/
+.pytest_cache/

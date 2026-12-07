@@ -1,0 +1,22 @@
+{
+  "total_files": 1000,
+  "valid_files": 1000,
+  "invalid_files": 0,
+  "timeouts_over_120s": 0,
+  "total_n": 17618,
+  "total_n_upper": 22147,
+  "n_over_n_upper_pct": 79.55,
+  "mean_n": 17.62,
+  "total_WA_mm2": 2167263585.42,
+  "mean_WA_mm2": 2167263.59,
+  "mean_utilization_pct": 75.92,
+  "median_utilization_pct": 75.83,
+  "min_utilization_pct": 63.69,
+  "max_utilization_pct": 88.12,
+  "mean_time_sec": 36.07,
+  "median_time_sec": 41.53,
+  "p95_time_sec": 45.55,
+  "max_time_sec": 47.18,
+  "wall_time_sec": 6035.49,
+  "errors_sample": []
+}
